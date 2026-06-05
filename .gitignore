@@ -1,0 +1,59 @@
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ==================== 虚拟环境 ====================
+.venv/
+venv/
+ENV/
+
+# ==================== IDE / 编辑器 ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ==================== 数据集（大文件，不上传）====================
+PetImages/
+data/
+raw/
+oxford_iiit_pet/
+*.zip
+*.tar.gz
+*.tar
+
+# ==================== 模型权重与检查点（大文件）====================
+checkpoints/*.pth
+!checkpoints/.gitkeep
+
+# ==================== 日志与输出 ====================
+logs/
+results/
+*.log
+
+# ==================== Jupyter Notebook ====================
+.ipynb_checkpoints/
+
+# ==================== 环境配置（含本地路径）====================
+.env
